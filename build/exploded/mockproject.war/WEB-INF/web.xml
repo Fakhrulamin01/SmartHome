@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="6.0" xmlns="https://jakarta.ee/xml/ns/jakartaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd">
+    
+    <context-param>
+        <param-name>jdbcURL</param-name>
+        <param-value>jdbc:mysql://localhost:3306/userdb</param-value>
+    </context-param>
+    <context-param>
+        <param-name>jdbcUsername</param-name>
+        <param-value>root</param-value>
+    </context-param>
+    <context-param>
+        <param-name>jdbcPassword</param-name>
+        <param-value>123456</param-value>
+    </context-param>
+    
+    
+    <servlet>
+        <servlet-name>RegisterServlet</servlet-name>
+        <servlet-class>RegisterServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RegisterServlet</servlet-name>
+        <url-pattern>/registerServlet</url-pattern>
+    </servlet-mapping>
+    
+     <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>LoginServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/loginServlet</url-pattern>
+    </servlet-mapping>
+    <servlet>
+        <servlet-name>DeviceServlet</servlet-name>
+        <servlet-class>DeviceServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DeviceServlet</servlet-name>
+        <url-pattern>/DeviceServlet</url-pattern>
+    </servlet-mapping>
+    <servlet>
+        <servlet-name>AddDeviceServlet</servlet-name>
+        <servlet-class>AddDeviceServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddDeviceServlet</servlet-name>
+        <url-pattern>/addDevice</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>DailyUsageServlet</servlet-name>
+        <servlet-class>DailyUsageServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DailyUsageServlet</servlet-name>
+        <url-pattern>/DailyUsageServlet</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>MonthlyUsageServlet</servlet-name>
+        <servlet-class>MonthlyUsageServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>MonthlyUsageServlet</servlet-name>
+        <url-pattern>/MonthlyUsageServlet</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>ScheduleServlet</servlet-name>
+        <servlet-class>ScheduleServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ScheduleServlet</servlet-name>
+        <url-pattern>/ScheduleServlet</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AutomationServlet</servlet-name>
+        <servlet-class>AutomationServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AutomationServlet</servlet-name>
+        <url-pattern>/AutomationServlet</url-pattern>
+    </servlet-mapping>
+</web-app>

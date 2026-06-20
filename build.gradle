@@ -1,0 +1,14 @@
+apply plugin: 'java'
+apply plugin: 'jacoco'
+apply plugin: 'war'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    providedCompile 'jakarta.platform:jakarta.jakartaee-web-api:10.0.0'
+    implementation 'com.google.code.gson:gson:2.11.0'
+    implementation 'org.json:json:20210307' // Replace with the latest version if needed
+    testImplementation     'junit:junit:4.13'
+}
